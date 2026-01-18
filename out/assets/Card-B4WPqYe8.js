@@ -1,0 +1,2 @@
+import{j as i}from"./index-DZxsUJA4.js";const p=({variant:r="default",padding:e="md",hover:o=!1,className:s="",children:a,...t})=>{const d="bg-background-surface rounded-lg",n={default:"",bordered:"border border-border",elevated:"shadow-lg"},l={none:"",sm:"p-4",md:"p-6",lg:"p-8"},c=o?"transition-all duration-300 hover:shadow-xl hover:-translate-y-1 cursor-pointer":"";return i.jsx("div",{className:`${d} ${n[r]} ${l[e]} ${c} ${s}`,...t,children:a})};export{p as C};
+//# sourceMappingURL=Card-B4WPqYe8.js.map
